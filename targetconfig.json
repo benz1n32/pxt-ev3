@@ -13,7 +13,7 @@
     },
     "galleries": {
         "Getting Started": "getting-started",
-        "Real World Vehicles": "real-world-vehicles",
+        "Real World Vehicles": "lessons/real-world-vehicles",
         "Tutorial Videos": "videos",
         "Brick Tutorials": "tutorials/brick",
         "Motor Tutorials": "tutorials/motors",

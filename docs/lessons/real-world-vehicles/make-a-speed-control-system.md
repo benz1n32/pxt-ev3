@@ -10,7 +10,7 @@ Design a cruise control system that changes a vehicle's speed with the touch of 
 
 [Open the official lesson](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/speed-control-system/). Which button will increase the speed? Which will slow the vehicle down?
 
-[![Open the illustrated LEGO Education lesson](/static/real-world-vehicles/make-a-speed-control-system/preview.jpg)](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/speed-control-system/)
+[![Open the illustrated LEGO Education lesson](/static/lessons/real-world-vehicles/make-a-speed-control-system/preview.jpg)](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/speed-control-system/)
 
 ## Step 3 - Build the vehicle
 

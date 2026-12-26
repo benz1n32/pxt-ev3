@@ -10,7 +10,7 @@ Design an autonomous vehicle that follows user-defined driving commands. Map a r
 
 [Open the official lesson](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-a-driverless-car/). How would you describe your route using just four direction buttons?
 
-[![Open the illustrated LEGO Education lesson](/static/real-world-vehicles/make-a-driverless-car/preview.jpg)](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-a-driverless-car/)
+[![Open the illustrated LEGO Education lesson](/static/lessons/real-world-vehicles/make-a-driverless-car/preview.jpg)](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-a-driverless-car/)
 
 ## Step 3 - Build the vehicle
 

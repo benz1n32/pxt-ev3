@@ -9,8 +9,8 @@
     },
     {
         "name": "Real World Vehicles",
-        "url": "/real-world-vehicles",
-        "imageUrl": "/static/real-world-vehicles/make-a-speed-control-system/cover.jpg"
+        "url": "/lessons/real-world-vehicles",
+        "imageUrl": "/static/lessons/real-world-vehicles/make-a-speed-control-system/cover.jpg"
     },
     {
         "name": "Tutorial Videos",
@@ -73,7 +73,7 @@
 ## See Also
 
 [Getting Started](/getting-started),
-[Real World Vehicles](/real-world-vehicles),
+[Real World Vehicles](/lessons/real-world-vehicles),
 [Tutorial Videos](/videos),
 [Brick Tutorials](/tutorials/brick),
 [Motor Tutorials](/tutorials/motors),

@@ -10,7 +10,7 @@ Design and build a robotic explorer that follows a path and communicates its pos
 
 [Open the official lesson](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-an-autonomous-robotics-explorer/). Where could you mount a sensor so it can follow the edge of a line?
 
-[![Open the illustrated LEGO Education lesson](/static/real-world-vehicles/make-an-autonomous-robotic-explorer/preview.jpg)](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-an-autonomous-robotics-explorer/)
+[![Open the illustrated LEGO Education lesson](/static/lessons/real-world-vehicles/make-an-autonomous-robotic-explorer/preview.jpg)](https://education.lego.com/en-us/lessons/ev3-real-world-vehicles/make-an-autonomous-robotics-explorer/)
 
 ## Step 3 - Build and mark a route
 
