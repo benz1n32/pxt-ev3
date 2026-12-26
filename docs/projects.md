@@ -48,9 +48,24 @@
         "imageUrl": "/static/tutorials/security-alert.png"
     },
     {
+        "name": "Engineering Lab",
+        "url": "/engineering-lab",
+        "imageUrl": "/static/engineering-lab/unit-cover.jpg"
+    },
+    {
         "name": "Design Engineering",
         "url": "/design-engineering",
         "imageUrl": "/static/lessons/make-it-move-without-wheels.png"
+    },
+    {
+        "name": "Computer Integrated Manufacturing",
+        "url": "/cim",
+        "imageUrl": "/static/cim/make-a-cnc-drawing-machine/cover.jpg"
+    },
+    {
+        "name": "Space Challenge",
+        "url": "/space-challenge",
+        "imageUrl": "/static/lessons/space-challenge/get-ready-to-go-to-mars/cover.jpg"
     },
     {
         "name": "Coding Activities",
@@ -81,7 +96,10 @@
 [Ultrasonic Sensor Tutorials](/tutorials/ultrasonic-sensor),
 [Gyroscope Sensor Tutorials](/tutorials/gyroscope-sensor),
 [Infrared Sensor Tutorials](/tutorials/infrared-sensor),
+[Engineering Lab](/engineering-lab),
 [Design Engineering](/design-engineering),
+[Computer Integrated Manufacturing](/cim),
+[Space Challenge](/space-challenge),
 [Coding Activities](/coding-activities),
 [Robot Trainer](/lessons/robot-trainer),
 [Maker](/maker)
