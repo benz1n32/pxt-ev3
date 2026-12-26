@@ -59,8 +59,8 @@
     },
     {
         "name": "Robot Trainer",
-        "url": "/robot-trainer",
-        "imageUrl": "/static/robot-trainer/moves-and-turns/cover.jpg"
+        "url": "/lessons/robot-trainer",
+        "imageUrl": "/static/lessons/robot-trainer/moves-and-turns/cover.jpg"
     },
     {
         "name": "Maker",
@@ -83,6 +83,6 @@
 [Infrared Sensor Tutorials](/tutorials/infrared-sensor),
 [Design Engineering](/design-engineering),
 [Coding Activities](/coding-activities),
-[Robot Trainer](/robot-trainer),
+[Robot Trainer](/lessons/robot-trainer),
 [Maker](/maker)
 

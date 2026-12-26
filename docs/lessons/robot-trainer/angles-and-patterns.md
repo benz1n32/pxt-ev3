@@ -8,11 +8,11 @@ How can the Driving Base make the same turn even when the wheels slip?
 
 **Duration:** 45-90 min. · **Level:** Intermediate · **Grades:** 6-8 (ages 11-14)
 
-![Angles and Patterns](/static/robot-trainer/angles-and-patterns/cover.jpg)
+![Angles and Patterns](/static/lessons/robot-trainer/angles-and-patterns/cover.jpg)
 
 ## Step 2 - Watch the lesson video @unplugged
 
-[![Watch Angles and Patterns](/static/robot-trainer/angles-and-patterns/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=d52b0f6a8d68f2a3db237f8066959073&source=embed&photo%5fid=55847242&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[![Watch Angles and Patterns](/static/lessons/robot-trainer/angles-and-patterns/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=d52b0f6a8d68f2a3db237f8066959073&source=embed&photo%5fid=55847242&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
 [Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=d52b0f6a8d68f2a3db237f8066959073&source=embed&photo%5fid=55847242&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
@@ -22,7 +22,7 @@ Build the [Driving Base](https://assets.education.lego.com/v3/assets/blt293eea58
 
 #### ~ tutorialhint
 
-![Driving Base for Angles and Patterns](/static/robot-trainer/angles-and-patterns/build.png)
+![Driving Base for Angles and Patterns](/static/lessons/robot-trainer/angles-and-patterns/build.png)
 
 ## Step 4 - Measure a pivot
 

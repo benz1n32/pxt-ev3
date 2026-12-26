@@ -8,11 +8,11 @@ Can a warning get louder and faster as a box gets closer?
 
 **Duration:** 45-90 min. · **Level:** Beginner · **Grades:** 6-8 (ages 11-14)
 
-![Objects and Obstacles](/static/robot-trainer/objects-and-obstacles/cover.jpg)
+![Objects and Obstacles](/static/lessons/robot-trainer/objects-and-obstacles/cover.jpg)
 
 ## Step 2 - Watch the lesson video @unplugged
 
-[![Watch Objects and Obstacles](/static/robot-trainer/objects-and-obstacles/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=4b1f8248a6c5647255fcc3bf32276e76&source=embed&photo%5fid=55847235&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[![Watch Objects and Obstacles](/static/lessons/robot-trainer/objects-and-obstacles/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=4b1f8248a6c5647255fcc3bf32276e76&source=embed&photo%5fid=55847235&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
 [Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=4b1f8248a6c5647255fcc3bf32276e76&source=embed&photo%5fid=55847235&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
@@ -22,7 +22,7 @@ Build the [Driving Base](https://assets.education.lego.com/v3/assets/blt293eea58
 
 #### ~ tutorialhint
 
-![Driving Base for Objects and Obstacles](/static/robot-trainer/objects-and-obstacles/build.png)
+![Driving Base for Objects and Obstacles](/static/lessons/robot-trainer/objects-and-obstacles/build.png)
 
 ## Step 4 - Read the distance
 

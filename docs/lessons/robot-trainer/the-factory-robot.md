@@ -8,11 +8,11 @@ Design two attachments or combine earlier designs. How close can you get to the 
 
 **Duration:** 90-120 min. · **Level:** Intermediate · **Grades:** 6-8 (ages 11-14)
 
-![The Factory Robot](/static/robot-trainer/the-factory-robot/cover.jpg)
+![The Factory Robot](/static/lessons/robot-trainer/the-factory-robot/cover.jpg)
 
 ## Step 2 - Lay out the factory floor @unplugged
 
-[![Factory path with measurements](/static/robot-trainer/the-factory-robot/path.png)](https://education.lego.com/en-us/lessons/ev3-robot-trainer/6-the-factory-robot/)
+[![Factory path with measurements](/static/lessons/robot-trainer/the-factory-robot/path.png)](https://education.lego.com/en-us/lessons/ev3-robot-trainer/6-the-factory-robot/)
 
 Use black tape, a measuring tape and a marker to recreate the [factory path](https://education.lego.com/en-us/lessons/ev3-robot-trainer/6-the-factory-robot/). Mark the target circle and put a large object at the charging station.
 

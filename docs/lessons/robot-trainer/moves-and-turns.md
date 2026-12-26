@@ -8,11 +8,11 @@ How can the factory team predict where the robot will stop? Compare time, wheel 
 
 **Duration:** 45-90 min. · **Level:** Beginner · **Grades:** 6-8 (ages 11-14)
 
-![Moves and Turns](/static/robot-trainer/moves-and-turns/cover.jpg)
+![Moves and Turns](/static/lessons/robot-trainer/moves-and-turns/cover.jpg)
 
 ## Step 2 - Watch the lesson video @unplugged
 
-[![Watch Moves and Turns](/static/robot-trainer/moves-and-turns/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=c391b6e90e5718cda079a427a4114c20&source=embed&photo%5fid=55847236&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[![Watch Moves and Turns](/static/lessons/robot-trainer/moves-and-turns/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=c391b6e90e5718cda079a427a4114c20&source=embed&photo%5fid=55847236&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
 [Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=c391b6e90e5718cda079a427a4114c20&source=embed&photo%5fid=55847236&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0) or explore the [Robot Trainer introduction](https://legoeducation.23video.com/v.ihtml/player.html?token=0d0731b2e57df3e0477fecfe11d9ba6c&source=embed&photo%5fid=55846976&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0).
 
@@ -22,7 +22,7 @@ Build the [Driving Base](https://assets.education.lego.com/v3/assets/blt293eea58
 
 #### ~ tutorialhint
 
-![Driving Base for Moves and Turns](/static/robot-trainer/moves-and-turns/build.png)
+![Driving Base for Moves and Turns](/static/lessons/robot-trainer/moves-and-turns/build.png)
 
 ## Step 4 - Compare distances
 

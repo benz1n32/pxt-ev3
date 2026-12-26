@@ -8,11 +8,11 @@ How can the robot bring back a box when its starting distance changes?
 
 **Duration:** 45-90 min. · **Level:** Beginner · **Grades:** 6-8 (ages 11-14)
 
-![Grab and Release](/static/robot-trainer/grab-and-release/cover.jpg)
+![Grab and Release](/static/lessons/robot-trainer/grab-and-release/cover.jpg)
 
 ## Step 2 - Watch the lesson video @unplugged
 
-[![Watch Grab and Release](/static/robot-trainer/grab-and-release/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=964414968792568b1a38aa1edbc8476c&source=embed&photo%5fid=55847237&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
+[![Watch Grab and Release](/static/lessons/robot-trainer/grab-and-release/video.jpg)](https://legoeducation.23video.com/v.ihtml/player.html?token=964414968792568b1a38aa1edbc8476c&source=embed&photo%5fid=55847237&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
 [Watch the lesson video](https://legoeducation.23video.com/v.ihtml/player.html?token=964414968792568b1a38aa1edbc8476c&source=embed&photo%5fid=55847237&autoPlay=0&autoMute=0&hideBigPlay=1&showDescriptions=0)
 
@@ -22,7 +22,7 @@ Build the [Driving Base](https://assets.education.lego.com/v3/assets/blt293eea58
 
 #### ~ tutorialhint
 
-![Driving Base for Grab and Release](/static/robot-trainer/grab-and-release/build.png)
+![Driving Base for Grab and Release](/static/lessons/robot-trainer/grab-and-release/build.png)
 
 ## Step 4 - Test the arm
 
