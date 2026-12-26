@@ -8,11 +8,6 @@
         "imageUrl": "/static/lessons/firmware.png"
     },
     {
-        "name": "Real World Vehicles",
-        "url": "/lessons/real-world-vehicles",
-        "imageUrl": "/static/lessons/real-world-vehicles/make-a-speed-control-system/cover.jpg"
-    },
-    {
         "name": "Tutorial Videos",
         "url": "/videos",
         "imageUrl": "https://legoeducation.videomarketingplatform.co/27288170/35719444/5d009e5f93fbf479c2e5ed2bf87a7990/thumbnail.png"
@@ -66,6 +61,11 @@
         "name": "Maker",
         "url": "/maker",
         "imageUrl": "/static/lessons/maker/make-a-sound-machine/lego-maker-sound-machine-1.jpg"
+    },
+    {
+        "name": "Real World Vehicles",
+        "url": "/lessons/real-world-vehicles",
+        "imageUrl": "/static/lessons/real-world-vehicles/make-a-speed-control-system/cover.jpg"
     }
 ]
 ```
@@ -73,7 +73,6 @@
 ## See Also
 
 [Getting Started](/getting-started),
-[Real World Vehicles](/lessons/real-world-vehicles),
 [Tutorial Videos](/videos),
 [Brick Tutorials](/tutorials/brick),
 [Motor Tutorials](/tutorials/motors),
@@ -84,5 +83,6 @@
 [Infrared Sensor Tutorials](/tutorials/infrared-sensor),
 [Design Engineering](/design-engineering),
 [Coding Activities](/coding-activities),
-[Maker](/maker)
+[Maker](/maker),
+[Real World Vehicles](/lessons/real-world-vehicles)
 

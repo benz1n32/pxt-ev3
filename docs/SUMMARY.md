@@ -33,11 +33,6 @@
     * [Object Near?](/tutorials/object-near)
     * [Security Alert](/tutorials/security-alert)
 
-* [Real World Vehicles](/lessons/real-world-vehicles)
-    * [Make a Speed Control System](/lessons/real-world-vehicles/make-a-speed-control-system)
-    * [Make an Autonomous Robotic Explorer](/lessons/real-world-vehicles/make-an-autonomous-robotic-explorer)
-    * [Make a Driverless Car](/lessons/real-world-vehicles/make-a-driverless-car)
-
 * [Coding Activities](/coding-activities)
     * [Autonomous Parking](/coding-activities/autonomous-parking)
     * [Reversing Safely](/coding-activities/reversing-safely)
@@ -58,6 +53,11 @@
     * [Make a Sound Machine](/maker/sound-machine)
     * [Make a Puppet](/maker/puppet)
     * [Make a Security Gadget](/maker/security-gadget)
+
+* [Real World Vehicles](/lessons/real-world-vehicles)
+    * [Make a Speed Control System](/lessons/real-world-vehicles/make-a-speed-control-system)
+    * [Make an Autonomous Robotic Explorer](/lessons/real-world-vehicles/make-an-autonomous-robotic-explorer)
+    * [Make a Driverless Car](/lessons/real-world-vehicles/make-a-driverless-car)
 
 * [FLL / City Shaper](/tutorials/city-shaper)
     * [Crane Mission / Robot 1](/tutorials/city-shaper/robot-1)

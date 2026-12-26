@@ -13,7 +13,6 @@
     },
     "galleries": {
         "Getting Started": "getting-started",
-        "Real World Vehicles": "lessons/real-world-vehicles",
         "Tutorial Videos": "videos",
         "Brick Tutorials": "tutorials/brick",
         "Motor Tutorials": "tutorials/motors",
@@ -24,7 +23,8 @@
         "Infrared Sensor Tutorials": "tutorials/infrared-sensor",
         "Design Engineering": "design-engineering",
         "Coding Activities": "coding-activities",
-        "Maker": "maker"
+        "Maker": "maker",
+        "Real World Vehicles": "lessons/real-world-vehicles"
     },
     "electronManifest": {
         "latest": "v1.2.26"
