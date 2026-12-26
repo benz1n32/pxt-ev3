@@ -74,6 +74,14 @@
     * [Secure the Power Supply](/space-challenge/secure-the-power-supply)
     * [Initiate Launch](/space-challenge/initiate-launch)
 
+* [Robot Trainer](/lessons/robot-trainer)
+    * [Moves and Turns](/lessons/robot-trainer/moves-and-turns)
+    * [Objects and Obstacles](/lessons/robot-trainer/objects-and-obstacles)
+    * [Grab and Release](/lessons/robot-trainer/grab-and-release)
+    * [Colors and Lines](/lessons/robot-trainer/colors-and-lines)
+    * [Angles and Patterns](/lessons/robot-trainer/angles-and-patterns)
+    * [The Factory Robot](/lessons/robot-trainer/the-factory-robot)
+
 * [Coding Activities](/coding-activities)
     * [Autonomous Parking](/coding-activities/autonomous-parking)
     * [Reversing Safely](/coding-activities/reversing-safely)
@@ -84,14 +92,6 @@
     * [Cruise Control](/coding-activities/cruise-control)
     * [Roaming Vehicles](/coding-activities/roaming-vehicles)
     * [Autonomous Intersection](/coding-activities/autonomous-intersection)
-
-* [Robot Trainer](/lessons/robot-trainer)
-    * [Moves and Turns](/lessons/robot-trainer/moves-and-turns)
-    * [Objects and Obstacles](/lessons/robot-trainer/objects-and-obstacles)
-    * [Grab and Release](/lessons/robot-trainer/grab-and-release)
-    * [Colors and Lines](/lessons/robot-trainer/colors-and-lines)
-    * [Angles and Patterns](/lessons/robot-trainer/angles-and-patterns)
-    * [The Factory Robot](/lessons/robot-trainer/the-factory-robot)
 
 * [Maker](/maker)
     * [Make a Sound Machine](/maker/sound-machine)

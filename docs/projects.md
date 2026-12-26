@@ -68,14 +68,14 @@
         "imageUrl": "/static/lessons/space-challenge/get-ready-to-go-to-mars/cover.jpg"
     },
     {
-        "name": "Coding Activities",
-        "url": "/coding-activities",
-        "imageUrl": "/static/lessons/coding-activities/autonomous-parking/auto-parking-connect.jpg"
-    },
-    {
         "name": "Robot Trainer",
         "url": "/lessons/robot-trainer",
         "imageUrl": "/static/lessons/robot-trainer/moves-and-turns/cover.jpg"
+    },
+    {
+        "name": "Coding Activities",
+        "url": "/coding-activities",
+        "imageUrl": "/static/lessons/coding-activities/autonomous-parking/auto-parking-connect.jpg"
     },
     {
         "name": "Maker",
@@ -100,7 +100,7 @@
 [Design Engineering](/design-engineering),
 [Computer Integrated Manufacturing](/cim),
 [Space Challenge](/space-challenge),
-[Coding Activities](/coding-activities),
 [Robot Trainer](/lessons/robot-trainer),
+[Coding Activities](/coding-activities),
 [Maker](/maker)
 

@@ -25,8 +25,8 @@
         "Design Engineering": "design-engineering",
         "Computer Integrated Manufacturing": "cim",
         "Space Challenge": "space-challenge",
-        "Coding Activities": "coding-activities",
         "Robot Trainer": "lessons/robot-trainer",
+        "Coding Activities": "coding-activities",
         "Maker": "maker"
     },
     "electronManifest": {
